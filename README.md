@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-45%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-26%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-19%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-0%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-46%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-27%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-19%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-0%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 1961 | [Check If String Is a Prefix of Array](problems/1961-Check-If-String-Is-a-Prefix-of-Array) | 🟩 Easy | `Java` | 2026-12-20 |
 | 215 | [Kth Largest Element in an Array](problems/0215-Kth-Largest-Element-in-an-Array) | 🟧 Medium | `Java` | 2026-12-20 |
 | 347 | [Top K Frequent Elements](problems/0347-Top-K-Frequent-Elements) | 🟧 Medium | `Java` | 2026-12-19 |
 | 210 | [Course Schedule II](problems/0210-Course-Schedule-II) | 🟧 Medium | `Java` | 2026-12-12 |
@@ -40,10 +41,9 @@
 | 424 | [Longest Repeating Character Replacement](problems/0424-Longest-Repeating-Character-Replacement) | 🟧 Medium | `Java` | 2026-12-08 |
 | 2315 | [Count Asterisks](problems/2315-Count-Asterisks) | 🟩 Easy | `Java` | 2026-12-07 |
 | 1021 | [Remove Outermost Parentheses](problems/1021-Remove-Outermost-Parentheses) | 🟩 Easy | `Java` | 2026-12-07 |
-| 3884 | [First Matching Character From Both Ends](problems/3884-First-Matching-Character-From-Both-Ends) | 🟩 Easy | `Java` | 2026-12-05 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 26 solved</summary>
+<summary><strong>🟩 Easy</strong> — 27 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -64,6 +64,7 @@
 | 1614 | [Maximum Nesting Depth of the Parentheses](problems/1614-Maximum-Nesting-Depth-of-the-Parentheses) | 🟩 Easy | `Java` | 2026-12-08 |
 | 1624 | [Largest Substring Between Two Equal Characters](problems/1624-Largest-Substring-Between-Two-Equal-Characters) | 🟩 Easy | `Java` | 2026-12-05 |
 | 1748 | [Sum of Unique Elements](problems/1748-Sum-of-Unique-Elements) | 🟩 Easy | `Java` | 2026-11-10 |
+| 1961 | [Check If String Is a Prefix of Array](problems/1961-Check-If-String-Is-a-Prefix-of-Array) | 🟩 Easy | `Java` | 2026-12-20 |
 | 2124 | [Check if All A's Appears Before All B's](problems/2124-Check-if-All-As-Appears-Before-All-Bs) | 🟩 Easy | `Java` | 2026-11-22 |
 | 2215 | [Find the Difference of Two Arrays](problems/2215-Find-the-Difference-of-Two-Arrays) | 🟩 Easy | `Java` | 2026-11-18 |
 | 2315 | [Count Asterisks](problems/2315-Count-Asterisks) | 🟩 Easy | `Java` | 2026-12-07 |
