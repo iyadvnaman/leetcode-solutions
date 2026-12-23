@@ -31,7 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
-| 3545 | [Minimum Deletions for At Most K Distinct Characters](problems/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters) | 🟩 Easy | `Java` | 2026-12-22 |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](problems/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters) | 🟩 Easy | `Java` | 2026-12-23 |
 | 1961 | [Check If String Is a Prefix of Array](problems/1961-Check-If-String-Is-a-Prefix-of-Array) | 🟩 Easy | `Java` | 2026-12-20 |
 | 347 | [Top K Frequent Elements](problems/0347-Top-K-Frequent-Elements) | 🟧 Medium | `Java` | 2026-12-19 |
 | 215 | [Kth Largest Element in an Array](problems/0215-Kth-Largest-Element-in-an-Array) | 🟧 Medium | `Java` | 2026-12-19 |
@@ -71,7 +71,7 @@
 | 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](problems/3105-Longest-Strictly-Increasing-or-Strictly-Decreasing-Subarray) | 🟩 Easy | `Java` | 2026-11-28 |
 | 3142 | [Check if Grid Satisfies Conditions](problems/3142-Check-if-Grid-Satisfies-Conditions) | 🟩 Easy | `Java` | 2026-10-23 |
 | 3360 | [Stone Removal Game](problems/3360-Stone-Removal-Game) | 🟩 Easy | `Java` | 2026-11-26 |
-| 3545 | [Minimum Deletions for At Most K Distinct Characters](problems/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters) | 🟩 Easy | `Java` | 2026-12-22 |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](problems/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters) | 🟩 Easy | `Java` | 2026-12-23 |
 | 3884 | [First Matching Character From Both Ends](problems/3884-First-Matching-Character-From-Both-Ends) | 🟩 Easy | `Java` | 2026-12-05 |
 | 4097 | [Minimum Value of Merged Integers](problems/4097-Minimum-Value-of-Merged-Integers) | 🟩 Easy | `Java` | 2026-11-02 |
 | 4125 | [Find the Mirror Exception](problems/4125-Find-the-Mirror-Exception) | 🟩 Easy | `Java` | 2026-12-02 |
