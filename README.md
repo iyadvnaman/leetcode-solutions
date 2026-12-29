@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 210 | [Course Schedule II](problems/0210-Course-Schedule-II) | 🟧 Medium | `Java` | 2026-12-29 |
 | 207 | [Course Schedule](problems/0207-Course-Schedule) | 🟧 Medium | `Java` | 2026-12-29 |
 | 3964 | [Minimum Lights to Illuminate a Road](problems/3964-Minimum-Lights-to-Illuminate-a-Road) | 🟧 Medium | `Java` | 2026-12-28 |
 | 3894 | [Traffic Signal Color](problems/3894-Traffic-Signal-Color) | 🟩 Easy | `Java` | 2026-12-27 |
@@ -40,7 +41,6 @@
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](problems/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters) | 🟩 Easy | `Java` | 2026-12-23 |
 | 1961 | [Check If String Is a Prefix of Array](problems/1961-Check-If-String-Is-a-Prefix-of-Array) | 🟩 Easy | `Java` | 2026-12-20 |
 | 347 | [Top K Frequent Elements](problems/0347-Top-K-Frequent-Elements) | 🟧 Medium | `Java` | 2026-12-19 |
-| 215 | [Kth Largest Element in an Array](problems/0215-Kth-Largest-Element-in-an-Array) | 🟧 Medium | `Java` | 2026-12-19 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 30 solved</summary>
@@ -96,7 +96,7 @@
 | 152 | [Maximum Product Subarray](problems/0152-Maximum-Product-Subarray) | 🟧 Medium | `Java` | 2026-11-20 |
 | 167 | [Two Sum II - Input Array Is Sorted](problems/0167-Two-Sum-II---Input-Array-Is-Sorted) | 🟧 Medium | `Java` | 2026-11-22 |
 | 207 | [Course Schedule](problems/0207-Course-Schedule) | 🟧 Medium | `Java` | 2026-12-29 |
-| 210 | [Course Schedule II](problems/0210-Course-Schedule-II) | 🟧 Medium | `Java` | 2026-12-12 |
+| 210 | [Course Schedule II](problems/0210-Course-Schedule-II) | 🟧 Medium | `Java` | 2026-12-29 |
 | 215 | [Kth Largest Element in an Array](problems/0215-Kth-Largest-Element-in-an-Array) | 🟧 Medium | `Java` | 2026-12-19 |
 | 238 | [Product of Array Except Self](problems/0238-Product-of-Array-Except-Self) | 🟧 Medium | `Java` | 2026-11-20 |
 | 319 | [Bulb Switcher](problems/0319-Bulb-Switcher) | 🟧 Medium | `Java` | 2026-12-24 |
