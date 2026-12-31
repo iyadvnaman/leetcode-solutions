@@ -1,12 +1,12 @@
 {
   "v": 1,
-  "updatedAt": 1798715689187,
+  "updatedAt": 1798715852489,
   "devices": {
+    "d7b59547-50fe-486a-b522-d38ebea0ca4d": {
+      "lastSeen": 1798715851293
+    },
     "b0080bb9-82aa-40d2-8861-d9f1e5d86a8a": {
       "lastSeen": 1798715684414
-    },
-    "d7b59547-50fe-486a-b522-d38ebea0ca4d": {
-      "lastSeen": 1798715384410
     },
     "b8c90ba4-3b9a-4326-a9cd-049450f4b0f5": {
       "lastSeen": 1793957358318
@@ -30,7 +30,7 @@
         "Hash Table"
       ],
       "title": "Two Sum",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "3": {
       "attempts": 1,
@@ -50,7 +50,7 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "11": {
       "attempts": 1,
@@ -70,7 +70,7 @@
         "Greedy"
       ],
       "title": "Container With Most Water",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "12": {
       "attempts": 2,
@@ -90,7 +90,7 @@
         "String"
       ],
       "title": "Integer to Roman",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "15": {
       "attempts": 2,
@@ -110,7 +110,7 @@
         "Sorting"
       ],
       "title": "3Sum",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "45": {
       "attempts": 1,
@@ -130,7 +130,7 @@
         "Greedy"
       ],
       "title": "Jump Game II",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "49": {
       "attempts": 2,
@@ -151,7 +151,7 @@
         "Sorting"
       ],
       "title": "Group Anagrams",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "53": {
       "attempts": 1,
@@ -171,7 +171,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Subarray",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "121": {
       "attempts": 1,
@@ -190,7 +190,7 @@
         "Dynamic Programming"
       ],
       "title": "Best Time to Buy and Sell Stock",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "125": {
       "attempts": 1,
@@ -209,7 +209,7 @@
         "String"
       ],
       "title": "Valid Palindrome",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "128": {
       "attempts": 1,
@@ -229,7 +229,7 @@
         "Union-Find"
       ],
       "title": "Longest Consecutive Sequence",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "152": {
       "attempts": 4,
@@ -248,7 +248,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Product Subarray",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "167": {
       "attempts": 2,
@@ -268,7 +268,7 @@
         "Binary Search"
       ],
       "title": "Two Sum II - Input Array Is Sorted",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "202": {
       "attempts": 2,
@@ -289,7 +289,7 @@
         "Floyd's Cycle Finding Algorithm"
       ],
       "title": "Happy Number",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "207": {
       "attempts": 1,
@@ -311,20 +311,20 @@
         "Directed Acyclic Graph"
       ],
       "title": "Course Schedule",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "210": {
-      "attempts": 1,
-      "bestMemory": "46.3 MB (Beats 69%)",
+      "attempts": 3,
+      "bestMemory": "46.6 MB (Beats 36%)",
       "bestRuntime": "6 ms (Beats 52%)",
-      "date": "2026-12-12",
+      "date": "2026-12-29",
       "difficulty": "Medium",
-      "firstSolvedOn": "2026-12-12",
+      "firstSolvedOn": "2026-12-29",
       "folderName": "0210-Course-Schedule-II",
       "language": "Java",
       "number": 210,
       "slug": "course-schedule-ii",
-      "solutionCount": 1,
+      "solutionCount": 2,
       "tags": [
         "Depth-First Search",
         "Breadth-First Search",
@@ -332,7 +332,7 @@
         "Topological Sort"
       ],
       "title": "Course Schedule II",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "215": {
       "attempts": 1,
@@ -354,7 +354,7 @@
         "Quickselect"
       ],
       "title": "Kth Largest Element in an Array",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "217": {
       "attempts": 1,
@@ -374,7 +374,7 @@
         "Sorting"
       ],
       "title": "Contains Duplicate",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "238": {
       "attempts": 2,
@@ -393,7 +393,7 @@
         "Prefix Sum"
       ],
       "title": "Product of Array Except Self",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "242": {
       "attempts": 1,
@@ -413,7 +413,7 @@
         "Sorting"
       ],
       "title": "Valid Anagram",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "290": {
       "attempts": 1,
@@ -432,7 +432,7 @@
         "String"
       ],
       "title": "Word Pattern",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "303": {
       "attempts": 2,
@@ -452,7 +452,7 @@
         "Prefix Sum"
       ],
       "title": "Range Sum Query - Immutable",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "319": {
       "attempts": 1,
@@ -471,7 +471,7 @@
         "Brainteaser"
       ],
       "title": "Bulb Switcher",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "347": {
       "attempts": 1,
@@ -496,7 +496,7 @@
         "Quickselect"
       ],
       "title": "Top K Frequent Elements",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "350": {
       "attempts": 3,
@@ -518,7 +518,7 @@
         "Sorting"
       ],
       "title": "Intersection of Two Arrays II",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "389": {
       "attempts": 1,
@@ -539,7 +539,7 @@
         "Sorting"
       ],
       "title": "Find the Difference",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "424": {
       "attempts": 4,
@@ -559,7 +559,7 @@
         "Sliding Window"
       ],
       "title": "Longest Repeating Character Replacement",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "560": {
       "attempts": 1,
@@ -579,7 +579,7 @@
         "Prefix Sum"
       ],
       "title": "Subarray Sum Equals K",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "802": {
       "attempts": 2,
@@ -602,7 +602,7 @@
         "Tarjan's SCC Algorithm"
       ],
       "title": "Find Eventual Safe States",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "884": {
       "attempts": 1,
@@ -622,7 +622,7 @@
         "Counting"
       ],
       "title": "Uncommon Words from Two Sentences",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "965": {
       "attempts": 1,
@@ -643,7 +643,7 @@
         "Binary Tree"
       ],
       "title": "Univalued Binary Tree",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "1021": {
       "attempts": 1,
@@ -663,7 +663,7 @@
         "Bracket Sequences"
       ],
       "title": "Remove Outermost Parentheses",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "1207": {
       "attempts": 1,
@@ -682,7 +682,7 @@
         "Hash Table"
       ],
       "title": "Unique Number of Occurrences",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "1512": {
       "attempts": 1,
@@ -703,7 +703,7 @@
         "Counting"
       ],
       "title": "Number of Good Pairs",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "1614": {
       "attempts": 4,
@@ -723,7 +723,7 @@
         "Bracket Sequences"
       ],
       "title": "Maximum Nesting Depth of the Parentheses",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "1624": {
       "attempts": 2,
@@ -742,7 +742,7 @@
         "String"
       ],
       "title": "Largest Substring Between Two Equal Characters",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "1748": {
       "attempts": 1,
@@ -762,7 +762,7 @@
         "Counting"
       ],
       "title": "Sum of Unique Elements",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "1781": {
       "attempts": 2,
@@ -782,7 +782,7 @@
         "Counting"
       ],
       "title": "Sum of Beauty of All Substrings",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "1961": {
       "attempts": 1,
@@ -802,7 +802,7 @@
         "String"
       ],
       "title": "Check If String Is a Prefix of Array",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "2053": {
       "attempts": 1,
@@ -823,7 +823,7 @@
         "Counting"
       ],
       "title": "Kth Distinct String in an Array",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "2085": {
       "attempts": 1,
@@ -844,7 +844,7 @@
         "Counting"
       ],
       "title": "Count Common Words With One Occurrence",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "2124": {
       "attempts": 1,
@@ -862,7 +862,7 @@
         "String"
       ],
       "title": "Check if All A's Appears Before All B's",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "2215": {
       "attempts": 1,
@@ -881,7 +881,7 @@
         "Hash Table"
       ],
       "title": "Find the Difference of Two Arrays",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "2315": {
       "attempts": 2,
@@ -899,7 +899,7 @@
         "String"
       ],
       "title": "Count Asterisks",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "2352": {
       "attempts": 1,
@@ -920,7 +920,7 @@
         "Simulation"
       ],
       "title": "Equal Row and Column Pairs",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "2567": {
       "attempts": 1,
@@ -940,7 +940,7 @@
         "Sorting"
       ],
       "title": "Minimum Score by Changing Two Elements",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "3105": {
       "attempts": 5,
@@ -958,7 +958,7 @@
         "Array"
       ],
       "title": "Longest Strictly Increasing or Strictly Decreasing Subarray",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "3142": {
       "attempts": 4,
@@ -977,7 +977,7 @@
         "Matrix"
       ],
       "title": "Check if Grid Satisfies Conditions",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "3360": {
       "attempts": 2,
@@ -996,20 +996,20 @@
         "Simulation"
       ],
       "title": "Stone Removal Game",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "3545": {
-      "attempts": 1,
-      "bestMemory": "43.8 MB (Beats 22%)",
+      "attempts": 2,
+      "bestMemory": "43.2 MB (Beats 91%)",
       "bestRuntime": "5 ms (Beats 42%)",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "difficulty": "Easy",
-      "firstSolvedOn": "2026-12-22",
+      "firstSolvedOn": "2026-12-23",
       "folderName": "3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters",
       "language": "Java",
       "number": 3545,
       "slug": "minimum-deletions-for-at-most-k-distinct-characters",
-      "solutionCount": 1,
+      "solutionCount": 2,
       "tags": [
         "Hash Table",
         "String",
@@ -1018,11 +1018,11 @@
         "Counting"
       ],
       "title": "Minimum Deletions for At Most K Distinct Characters",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "3842": {
-      "attempts": 1,
-      "bestMemory": "46.3 MB (Beats 34%)",
+      "attempts": 2,
+      "bestMemory": "46.3 MB (Beats 54%)",
       "bestRuntime": "7 ms (Beats 44%)",
       "date": "2026-12-26",
       "difficulty": "Easy",
@@ -1031,7 +1031,7 @@
       "language": "Java",
       "number": 3842,
       "slug": "toggle-light-bulbs",
-      "solutionCount": 1,
+      "solutionCount": 2,
       "tags": [
         "Array",
         "Hash Table",
@@ -1039,7 +1039,7 @@
         "Simulation"
       ],
       "title": "Toggle Light Bulbs",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "3884": {
       "attempts": 1,
@@ -1058,7 +1058,7 @@
         "String"
       ],
       "title": "First Matching Character From Both Ends",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "3894": {
       "attempts": 1,
@@ -1078,7 +1078,7 @@
         "Simulation"
       ],
       "title": "Traffic Signal Color",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "3964": {
       "attempts": 1,
@@ -1097,7 +1097,7 @@
         "Prefix Sum"
       ],
       "title": "Minimum Lights to Illuminate a Road",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "4097": {
       "attempts": 1,
@@ -1113,7 +1113,7 @@
       "solutionCount": 1,
       "tags": [],
       "title": "Minimum Value of Merged Integers",
-      "at": 1798715684414
+      "at": 1798715851293
     },
     "4125": {
       "attempts": 2,
@@ -1129,7 +1129,7 @@
       "solutionCount": 2,
       "tags": [],
       "title": "Find the Mirror Exception",
-      "at": 1798715684414
+      "at": 1798715851293
     }
   },
   "achievements": {
