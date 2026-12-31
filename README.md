@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-56%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-33%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-23%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-0%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-57%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-34%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-23%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-0%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 1791 | [Find Center of Star Graph](problems/1791-Find-Center-of-Star-Graph) | 🟩 Easy | `Java` | 2026-12-31 |
 | 2085 | [Count Common Words With One Occurrence](problems/2085-Count-Common-Words-With-One-Occurrence) | 🟩 Easy | `Java` | 2026-12-30 |
 | 2053 | [Kth Distinct String in an Array](problems/2053-Kth-Distinct-String-in-an-Array) | 🟩 Easy | `Java` | 2026-12-30 |
 | 884 | [Uncommon Words from Two Sentences](problems/0884-Uncommon-Words-from-Two-Sentences) | 🟩 Easy | `Java` | 2026-12-30 |
@@ -40,10 +41,9 @@
 | 3894 | [Traffic Signal Color](problems/3894-Traffic-Signal-Color) | 🟩 Easy | `Java` | 2026-12-27 |
 | 3842 | [Toggle Light Bulbs](problems/3842-Toggle-Light-Bulbs) | 🟩 Easy | `Java` | 2026-12-26 |
 | 1781 | [Sum of Beauty of All Substrings](problems/1781-Sum-of-Beauty-of-All-Substrings) | 🟧 Medium | `Java` | 2026-12-25 |
-| 319 | [Bulb Switcher](problems/0319-Bulb-Switcher) | 🟧 Medium | `Java` | 2026-12-24 |
 
 <details>
-<summary><strong>🟩 Easy</strong> — 33 solved</summary>
+<summary><strong>🟩 Easy</strong> — 34 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -65,6 +65,7 @@
 | 1614 | [Maximum Nesting Depth of the Parentheses](problems/1614-Maximum-Nesting-Depth-of-the-Parentheses) | 🟩 Easy | `Java` | 2026-12-08 |
 | 1624 | [Largest Substring Between Two Equal Characters](problems/1624-Largest-Substring-Between-Two-Equal-Characters) | 🟩 Easy | `Java` | 2026-12-05 |
 | 1748 | [Sum of Unique Elements](problems/1748-Sum-of-Unique-Elements) | 🟩 Easy | `Java` | 2026-11-10 |
+| 1791 | [Find Center of Star Graph](problems/1791-Find-Center-of-Star-Graph) | 🟩 Easy | `Java` | 2026-12-31 |
 | 1961 | [Check If String Is a Prefix of Array](problems/1961-Check-If-String-Is-a-Prefix-of-Array) | 🟩 Easy | `Java` | 2026-12-20 |
 | 2053 | [Kth Distinct String in an Array](problems/2053-Kth-Distinct-String-in-an-Array) | 🟩 Easy | `Java` | 2026-12-30 |
 | 2085 | [Count Common Words With One Occurrence](problems/2085-Count-Common-Words-With-One-Occurrence) | 🟩 Easy | `Java` | 2026-12-30 |
