@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-57%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-34%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-23%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-0%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-58%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-34%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-24%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-0%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 78 | [Subsets](problems/0078-Subsets) | 🟧 Medium | `Java` | 2027-01-01 |
 | 1791 | [Find Center of Star Graph](problems/1791-Find-Center-of-Star-Graph) | 🟩 Easy | `Java` | 2026-12-31 |
 | 2085 | [Count Common Words With One Occurrence](problems/2085-Count-Common-Words-With-One-Occurrence) | 🟩 Easy | `Java` | 2026-12-30 |
 | 2053 | [Kth Distinct String in an Array](problems/2053-Kth-Distinct-String-in-an-Array) | 🟩 Easy | `Java` | 2026-12-30 |
@@ -40,7 +41,6 @@
 | 3964 | [Minimum Lights to Illuminate a Road](problems/3964-Minimum-Lights-to-Illuminate-a-Road) | 🟧 Medium | `Java` | 2026-12-28 |
 | 3894 | [Traffic Signal Color](problems/3894-Traffic-Signal-Color) | 🟩 Easy | `Java` | 2026-12-27 |
 | 3842 | [Toggle Light Bulbs](problems/3842-Toggle-Light-Bulbs) | 🟩 Easy | `Java` | 2026-12-26 |
-| 1781 | [Sum of Beauty of All Substrings](problems/1781-Sum-of-Beauty-of-All-Substrings) | 🟧 Medium | `Java` | 2026-12-25 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 34 solved</summary>
@@ -85,7 +85,7 @@
 </details>
 
 <details>
-<summary><strong>🟧 Medium</strong> — 23 solved</summary>
+<summary><strong>🟧 Medium</strong> — 24 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
@@ -96,6 +96,7 @@
 | 45 | [Jump Game II](problems/0045-Jump-Game-II) | 🟧 Medium | `Java` | 2026-11-11 |
 | 49 | [Group Anagrams](problems/0049-Group-Anagrams) | 🟧 Medium | `Java` | 2026-11-25 |
 | 53 | [Maximum Subarray](problems/0053-Maximum-Subarray) | 🟧 Medium | `Java` | 2026-11-20 |
+| 78 | [Subsets](problems/0078-Subsets) | 🟧 Medium | `Java` | 2027-01-01 |
 | 128 | [Longest Consecutive Sequence](problems/0128-Longest-Consecutive-Sequence) | 🟧 Medium | `Java` | 2026-12-02 |
 | 152 | [Maximum Product Subarray](problems/0152-Maximum-Product-Subarray) | 🟧 Medium | `Java` | 2026-11-20 |
 | 167 | [Two Sum II - Input Array Is Sorted](problems/0167-Two-Sum-II---Input-Array-Is-Sorted) | 🟧 Medium | `Java` | 2026-11-22 |
